@@ -63,4 +63,4 @@ Worked on **IIoT dashboards**, **warehouse management systems**, real-time monit
 ---
  
 ## 🌐 Connect With Me
-<a href="[https://linkedin.com/in/](https://www.linkedin.com/in/jayanth-shree-vishnu-a80858259/)" target="_blank">LinkedIn</a> | <a href="mailto:jayanthvishnu56@gmail.com">Email</a
+<a href="[https://linkedin.com/in/](https://www.linkedin.com/in/jayanth-shree-vishnu-a80858259/)" target="_blank">LinkedIn</a> | <a href="mailto:jayanthvishnu56@gmail.com">Email</a>
